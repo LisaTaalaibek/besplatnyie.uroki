@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Изучаем код | HTML, CSS, JavaScript с нуля</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Шапка сайта -->
+    <header>
+      <div class="container">
+        <nav>
+          <div class="logo">
+            <span class="logo-code">&lt;/&gt;</span>
+            <span class="logo-text">ИзучаемКод</span>
+          </div>
+          <ul class="nav-menu">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#html">HTML</a></li>
+            <li><a href="#css">CSS</a></li>
+            <li><a href="#js">JavaScript</a></li>
+          </ul>
+          <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Главная страница -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>
+            Изучайте <span class="highlight">HTML, CSS и JavaScript</span> с
+            нуля
+          </h1>
+          <p>
+            Полностью бесплатные уроки для начинающих. Никакой воды - только
+            практика и понятные объяснения.
+          </p>
+          <div class="hero-buttons">
+            <a href="#html" class="btn btn-primary">Начать с HTML</a>
+            <a href="#css" class="btn btn-secondary">Изучать CSS</a>
+            <a href="#js" class="btn btn-secondary">Изучать JS</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="code-block">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <pre><span class="blue">&lt;!DOCTYPE html&gt;</span>
+<span class="blue">&lt;html&gt;</span>
+  <span class="blue">&lt;head&gt;</span>
+    <span class="blue">&lt;title&gt;</span><span class="white">Мой сайт</span><span class="blue">&lt;/title&gt;</span>
+  <span class="blue">&lt;/head&gt;</span>
+  <span class="blue">&lt;body&gt;</span>
+    <span class="blue">&lt;h1&gt;</span><span class="white">Привет, мир!</span><span class="blue">&lt;/h1&gt;</span>
+  <span class="blue">&lt;/body&gt;</span>
+<span class="blue">&lt;/html&gt;</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок с HTML уроками -->
+    <section id="html" class="lesson-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span class="html-icon"><i class="fab fa-html5"></i></span> HTML для
+            начинающих
+          </h2>
+          <p>Изучите основы веб-разметки с простыми и понятными уроками</p>
+        </div>
+
+        <div class="lesson-grid">
+          <!-- Урок 1 -->
+          <div class="lesson-card" onclick="showLesson('html', 1)">
+            <div class="lesson-number">1</div>
+            <h3>Что такое HTML?</h3>
+            <p>Узнайте, что такое HTML и как устроены веб-страницы</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 5 минут</span
+            >
+          </div>
+
+          <!-- Урок 2 -->
+          <div class="lesson-card" onclick="showLesson('html', 2)">
+            <div class="lesson-number">2</div>
+            <h3>Структура HTML документа</h3>
+            <p>Изучите базовую структуру любой веб-страницы</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 7 минут</span
+            >
+          </div>
+
+          <!-- Урок 3 -->
+          <div class="lesson-card" onclick="showLesson('html', 3)">
+            <div class="lesson-number">3</div>
+            <h3>Заголовки и параграфы</h3>
+            <p>Как правильно использовать заголовки и текст</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 6 минут</span
+            >
+          </div>
+
+          <!-- Урок 4 -->
+          <div class="lesson-card" onclick="showLesson('html', 4)">
+            <div class="lesson-number">4</div>
+            <h3>Ссылки и изображения</h3>
+            <p>Добавляем ссылки и картинки на страницу</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 8 минут</span
+            >
+          </div>
+
+          <!-- Урок 5 -->
+          <div class="lesson-card" onclick="showLesson('html', 5)">
+            <div class="lesson-number">5</div>
+            <h3>Списки и таблицы</h3>
+            <p>Создаем списки и таблицы в HTML</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 10 минут</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок с CSS уроками -->
+    <section id="css" class="lesson-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span class="css-icon"><i class="fab fa-css3-alt"></i></span> CSS
+            для начинающих
+          </h2>
+          <p>Научитесь делать красивые и стильные веб-страницы</p>
+        </div>
+
+        <div class="lesson-grid">
+          <!-- Урок 1 -->
+          <div class="lesson-card" onclick="showLesson('css', 1)">
+            <div class="lesson-number">1</div>
+            <h3>Введение в CSS</h3>
+            <p>Что такое CSS и как его подключить к HTML</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 6 минут</span
+            >
+          </div>
+
+          <!-- Урок 2 -->
+          <div class="lesson-card" onclick="showLesson('css', 2)">
+            <div class="lesson-number">2</div>
+            <h3>Селекторы в CSS</h3>
+            <p>Как выбирать элементы для стилизации</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 8 минут</span
+            >
+          </div>
+
+          <!-- Урок 3 -->
+          <div class="lesson-card" onclick="showLesson('css', 3)">
+            <div class="lesson-number">3</div>
+            <h3>Цвета и фон</h3>
+            <p>Работа с цветами, фонами и градиентами</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 7 минут</span
+            >
+          </div>
+
+          <!-- Урок 4 -->
+          <div class="lesson-card" onclick="showLesson('css', 4)">
+            <div class="lesson-number">4</div>
+            <h3>Текст и шрифты</h3>
+            <p>Настройка текста и подключение шрифтов</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 8 минут</span
+            >
+          </div>
+
+          <!-- Урок 5 -->
+          <div class="lesson-card" onclick="showLesson('css', 5)">
+            <div class="lesson-number">5</div>
+            <h3>Блочная модель</h3>
+            <p>Отступы, рамки и размеры элементов</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 10 минут</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок с JavaScript уроками -->
+    <section id="js" class="lesson-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span class="js-icon"><i class="fab fa-js"></i></span> JavaScript
+            для начинающих
+          </h2>
+          <p>Добавьте интерактивность на свой сайт</p>
+        </div>
+
+        <div class="lesson-grid">
+          <!-- Урок 1 -->
+          <div class="lesson-card" onclick="showLesson('js', 1)">
+            <div class="lesson-number">1</div>
+            <h3>Основы JavaScript</h3>
+            <p>Первые шаги в мире программирования</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 7 минут</span
+            >
+          </div>
+
+          <!-- Урок 2 -->
+          <div class="lesson-card" onclick="showLesson('js', 2)">
+            <div class="lesson-number">2</div>
+            <h3>Переменные</h3>
+            <p>Учимся хранить данные в переменных</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 8 минут</span
+            >
+          </div>
+
+          <!-- Урок 3 -->
+          <div class="lesson-card" onclick="showLesson('js', 3)">
+            <div class="lesson-number">3</div>
+            <h3>Типы данных</h3>
+            <p>Числа, строки, булевы значения</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 9 минут</span
+            >
+          </div>
+
+          <!-- Урок 4 -->
+          <div class="lesson-card" onclick="showLesson('js', 4)">
+            <div class="lesson-number">4</div>
+            <h3>Условные операторы</h3>
+            <p>if, else и логические выражения</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 10 минут</span
+            >
+          </div>
+
+          <!-- Урок 5 -->
+          <div class="lesson-card" onclick="showLesson('js', 5)">
+            <div class="lesson-number">5</div>
+            <h3>Циклы</h3>
+            <p>for и while - повторяем действия</p>
+            <span class="lesson-duration"
+              ><i class="far fa-clock"></i> 11 минут</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Модальное окно с уроком -->
+    <div id="lessonModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modal-title">Урок</h2>
+          <span class="close-modal">&times;</span>
+        </div>
+        <div class="modal-body" id="modal-body">
+          <!-- Содержимое урока будет подгружаться сюда -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer>
+      <div class="container">
+        <p>© 2026 ИзучаемКод - бесплатные уроки по программированию для всех</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
